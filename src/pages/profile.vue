@@ -3,6 +3,8 @@ import { ref } from "vue";
 
 import Profile from "../components/profile/profile.vue";
 import Activity from "../components/profile/activity.vue";
+import Saves from "../components/profile/saves.vue";
+import Settings from "../components/profile/settings.vue";
 
 const activeTab = ref("Profile");
 </script>
@@ -42,9 +44,11 @@ const activeTab = ref("Profile");
             <button class="tab btn" :class="{ active: activeTab === 'Settings' }" @click="activeTab = 'Settings'">Settings</button>
         </div>
 
-        <div v-if="activeTab === 'Profile' || activeTab === 'Activity'" class="profile_content">
+        <div class="profile_content">
             <Profile v-if="activeTab === 'Profile'" />
-            <Activity v-else />
+            <Activity v-else-if="activeTab === 'Activity'" />
+            <Saves v-else-if="activeTab === 'Saves'" />
+            <Settings v-else-if="activeTab === 'Settings'" />
         </div>
     </div>
 </template>
