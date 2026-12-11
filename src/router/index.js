@@ -3,11 +3,9 @@ import { createRouter, createWebHistory } from "vue-router";
 import Home from "../pages/home.vue";
 import Questions from "../pages/questions.vue";
 import Tags from "../pages/tags.vue";
-import SavesPage from "../pages/saves.vue";
 import ProfilePage from "../pages/profile.vue";
 import ProfileOverview from "../components/profile/profile.vue";
 import ProfileActivity from "../components/profile/activity.vue";
-import ProfileSaves from "../components/profile/saves.vue";
 import ProfileSettings from "../components/profile/settings.vue";
 
 const router = createRouter({
@@ -16,7 +14,6 @@ const router = createRouter({
         { path: "/", component: Home },
         { path: "/questions", component: Questions },
         { path: "/tags", component: Tags },
-        { path: "/saves", component: SavesPage },
         {
             path: "/profile",
             component: ProfilePage,
