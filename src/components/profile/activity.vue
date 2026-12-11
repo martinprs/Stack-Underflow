@@ -90,6 +90,38 @@ const activeTab = ref("Answers");
             </div>
         </section>
 
+        <section v-else-if="activeTab === 'Tags'" id="tags-tab" class="questions-content flex-grow-1">
+            <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
+                <h2 class="activity-title">0 Tags</h2>
+            </div>
+            <div class="card activity-card">
+                <div class="activity-empty-state d-flex align-items-center justify-content-center">
+                    <p class="mb-0">
+                        You have not participated in any <a href="#">tags</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!--
+        <section id="tags-tab" class="tags-content flex-grow-1">
+            <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
+                <h2 class="activity-title">1 Tags</h2>
+            </div>
+            <div class="card tags-card">
+                <div class="tag-row d-flex align-items-center justify-content-between flex-wrap gap-3">
+                    <a class="tag-link" href="#">javascript</a>
+                    <div class="tag-stats d-flex align-items-center gap-3">
+                        <div class="d-flex align-items-center"><span class="tag-stat-value">0</span><span>Score</span>
+                        </div>
+                        <div class="d-flex align-items-center"><span class="tag-stat-value">1</span><span>post</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        -->
+
         <section v-else-if="activeTab === 'Articles'" id="articles-tab" class="articles-content flex-grow-1">
             <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
                 <h2 class="activity-title">0 Articles</h2>
@@ -115,7 +147,33 @@ const activeTab = ref("Answers");
                 </div>
             </div>
         </section>
+
+        <section v-else-if="activeTab === 'Responses'" id="responses-tab" class="responses-content flex-grow-1">
+            <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
+                <h2 class="activity-title">0 Responses</h2>
+            </div>
+            <div class="card activity-card">
+                <div class="activity-empty-state d-flex align-items-center justify-content-center">
+                    <p class="mb-0">
+                        You haven't made any <a href="#">responses</a>
+                    </p>
+                </div>
+            </div>
+        </section>
         
+        <section v-else-if="activeTab === 'Votes'" id="votes-tab" class="votes-content flex-grow-1">
+            <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
+                <h2 class="activity-title">0 Votes</h2>
+            </div>
+            <div class="card activity-card">
+                <div class="activity-empty-state d-flex align-items-center justify-content-center">
+                    <p class="mb-0">
+                        You haven't <a href="#">voted</a> any posts
+                    </p>
+                </div>
+            </div>
+        </section>
+
     </div>
 </template>
 
@@ -132,6 +190,61 @@ const activeTab = ref("Answers");
     margin: 0;
     font-size: 20px;
     font-weight: 400;
+}
+
+.tags-card {
+    overflow: hidden;
+    border-color: hsl(210, 8%, 85%);
+    border-radius: 6px;
+}
+
+.tag-row {
+    min-height: 52px;
+    padding: 12px;
+    border-bottom: 1px solid hsl(210, 8%, 85%);
+    color: hsl(210, 8%, 35%);
+    font-size: 13px;
+}
+
+.tag-row__last {
+    border-bottom: 0;
+}
+
+.tag-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 6px;
+    border-radius: 4px;
+    background-color: hsl(210, 8%, 95%);
+    color: hsl(210, 8%, 25%);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.tag-link:hover {
+    background-color: hsl(210, 8%, 90%);
+    color: hsl(210, 8%, 15%);
+}
+
+.tag-link__sponsored {
+    border: 1px solid hsl(210, 8%, 75%);
+    background-color: white;
+}
+
+.tag-link__sponsored svg {
+    margin-right: 4px;
+    fill: currentColor;
+}
+
+.tag-stats {
+    color: hsl(210, 8%, 45%);
+}
+
+.tag-stat-value {
+    margin-right: 4px;
+    color: hsl(210, 8%, 15%);
+    font-size: 16px;
 }
 
 .answers-sort-button:focus {
