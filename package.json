@@ -10,6 +10,7 @@
   "scripts": {
     "client": "npm run dev --workspace=client",
     "client-build": "npm run build --workspace=client",
-    "client-preview": "npm run preview --workspace=client"
+    "client-preview": "npm run preview --workspace=client",
+    "server": "npm run dev --workspace=server"
   }
 }
