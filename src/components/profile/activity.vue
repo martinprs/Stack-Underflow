@@ -1,7 +1,7 @@
 <script setup>
 import { ref } from "vue";
 
-const selectedSort = ref("Score");
+const activeTab = ref("Answers");
 </script>
 
 <template>
@@ -9,32 +9,42 @@ const selectedSort = ref("Score");
         <nav class="activity-nav d-none d-lg-block" aria-label="Activity">
             <ul class="nav flex-column">
                 <li class="nav-item">
-                    <button type="button" class="nav-link activity-nav-link active" title="Answers you provided">
+                    <button type="button" class="nav-link activity-nav-link"
+                        :class="{ active: activeTab === 'Answers' }" title="Answers you provided"
+                        @click="activeTab = 'Answers'">
                         <span>Answers</span>
                     </button>
                 </li>
                 <li class="nav-item">
-                    <button type="button" class="nav-link activity-nav-link" title="Questions you asked">
+                    <button type="button" class="nav-link activity-nav-link"
+                        :class="{ active: activeTab === 'Questions' }" title="Questions you asked"
+                        @click="activeTab = 'Questions'">
                         <span>Questions</span>
                     </button>
                 </li>
                 <li class="nav-item">
-                    <button type="button" class="nav-link activity-nav-link" title="Tags you have posts in">
+                    <button type="button" class="nav-link activity-nav-link" :class="{ active: activeTab === 'Tags' }"
+                        title="Tags you have posts in" @click="activeTab = 'Tags'">
                         <span>Tags</span>
                     </button>
                 </li>
                 <li class="nav-item">
-                    <button type="button" class="nav-link activity-nav-link" title="Posts you are following">
+                    <button type="button" class="nav-link activity-nav-link"
+                        :class="{ active: activeTab === 'Following' }" title="Posts you are following"
+                        @click="activeTab = 'Following'">
                         <span>Following</span>
                     </button>
                 </li>
                 <li class="nav-item">
-                    <button type="button" class="nav-link activity-nav-link" title="Your recent responses">
+                    <button type="button" class="nav-link activity-nav-link"
+                        :class="{ active: activeTab === 'Responses' }" title="Your recent responses"
+                        @click="activeTab = 'Responses'">
                         <span>Responses</span>
                     </button>
                 </li>
                 <li class="nav-item">
-                    <button type="button" class="nav-link activity-nav-link" title="Votes you have cast">
+                    <button type="button" class="nav-link activity-nav-link" :class="{ active: activeTab === 'Votes' }"
+                        title="Votes you have cast" @click="activeTab = 'Votes'">
                         <span>Votes</span>
                     </button>
                 </li>
