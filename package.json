@@ -2,8 +2,10 @@
   "name": "Stack-Underflow",
   "version": "1.0.0",
   "private": true,
+  "description": "Stack Overflow clone project",
   "workspaces": [
-    "client"
+    "client",
+    "server"
   ],
   "scripts": {
     "client": "npm run dev --workspace=client",
