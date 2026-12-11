@@ -5,6 +5,7 @@ import Questions from "../pages/questions.vue";
 import Tags from "../pages/tags.vue";
 import ProfilePage from "../pages/profile.vue";
 import ProfileOverview from "../components/profile/profile.vue";
+import ProfileSaves from "../components/profile/saves.vue";
 import ProfileActivity from "../components/profile/activity.vue";
 import ProfileSettings from "../components/profile/settings.vue";
 
