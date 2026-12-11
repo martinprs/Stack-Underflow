@@ -30,6 +30,13 @@ const activeTab = ref("Answers");
                 </li>
                 <li class="nav-item">
                     <button type="button" class="nav-link activity-nav-link"
+                        :class="{ active: activeTab === 'Articles' }" title="Articles you created"
+                        @click="activeTab = 'Articles'">
+                        <span>Articles</span>
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button type="button" class="nav-link activity-nav-link"
                         :class="{ active: activeTab === 'Following' }" title="Posts you are following"
                         @click="activeTab = 'Following'">
                         <span>Following</span>
@@ -51,7 +58,7 @@ const activeTab = ref("Answers");
             </ul>
         </nav>
 
-        <section id="answers-tab" class="answers-content flex-grow-1">
+        <section v-if="activeTab === 'Answers'" id="answers-tab" class="answers-content flex-grow-1">
             <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
                 <h2 class="activity-title">0 Answers</h2>
             </div>
@@ -67,7 +74,7 @@ const activeTab = ref("Answers");
             </div>
         </section>
 
-        <section id="questions-tab" class="questions-content flex-grow-1">
+        <section v-else-if="activeTab === 'Questions'" id="questions-tab" class="questions-content flex-grow-1">
             <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
                 <h2 class="activity-title">0 Questions</h2>
             </div>
@@ -83,7 +90,7 @@ const activeTab = ref("Answers");
             </div>
         </section>
 
-        <section id="articles-tab" class="articles-content flex-grow-1">
+        <section v-else-if="activeTab === 'Articles'" id="articles-tab" class="articles-content flex-grow-1">
             <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
                 <h2 class="activity-title">0 Articles</h2>
             </div>
@@ -96,7 +103,7 @@ const activeTab = ref("Answers");
             </div>
         </section>
 
-        <section id="following-tab" class="following-content flex-grow-1">
+        <section v-else-if="activeTab === 'Following'" id="following-tab" class="following-content flex-grow-1">
             <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
                 <h2 class="activity-title">0 Followed posts</h2>
             </div>
