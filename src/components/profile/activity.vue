@@ -52,20 +52,63 @@ const activeTab = ref("Answers");
         </nav>
 
         <section id="answers-tab" class="answers-content flex-grow-1">
-            <div class="answers-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
-                <h2 class="answers-title">0 Answers</h2>
+            <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
+                <h2 class="activity-title">0 Answers</h2>
             </div>
-            <div class="card answers-card">
-                <div class="answers-empty-state d-flex align-items-center justify-content-center">
+            <div class="card activity-card">
+                <div class="activity-empty-state d-flex align-items-center justify-content-center">
                     <p class="mb-0">
                         You have not <a href="#">answered</a> any questions
                     </p>
                 </div>
-                <div class="answers-footer">
+                <div class="activity-footer">
                     <a href="#">Deleted answers</a>
                 </div>
             </div>
         </section>
+
+        <section id="questions-tab" class="questions-content flex-grow-1">
+            <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
+                <h2 class="activity-title">0 Questions</h2>
+            </div>
+            <div class="card activity-card">
+                <div class="activity-empty-state d-flex align-items-center justify-content-center">
+                    <p class="mb-0">
+                        You have not <a href="#">asked</a> any questions
+                    </p>
+                </div>
+                <div class="activity-footer">
+                    <a href="#">Deleted questions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="articles-tab" class="articles-content flex-grow-1">
+            <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
+                <h2 class="activity-title">0 Articles</h2>
+            </div>
+            <div class="card activity-card">
+                <div class="activity-empty-state d-flex align-items-center justify-content-center">
+                    <p class="mb-0">
+                        You have not created any <a href="#">articles</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="following-tab" class="following-content flex-grow-1">
+            <div class="activity-header d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
+                <h2 class="activity-title">0 Followed posts</h2>
+            </div>
+            <div class="card activity-card">
+                <div class="activity-empty-state d-flex align-items-center justify-content-center">
+                    <p class="mb-0">
+                        You are not <a href="#">following any posts</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+        
     </div>
 </template>
 
@@ -78,7 +121,7 @@ const activeTab = ref("Answers");
     flex: 0 0 160px;
 }
 
-.answers-title {
+.activity-title {
     margin: 0;
     font-size: 20px;
     font-weight: 400;
@@ -88,32 +131,32 @@ const activeTab = ref("Answers");
     box-shadow: none;
 }
 
-.answers-card {
+.activity-card {
     overflow: hidden;
     border-color: hsl(210, 8%, 85%);
     border-radius: 6px;
 }
 
-.answers-empty-state {
+.activity-empty-state {
     min-height: 113px;
     padding: 24px;
     color: hsl(210, 8%, 45%);
     font-size: 13px;
 }
 
-.answers-empty-state a,
-.answers-footer a {
+.activity-empty-state a,
+.activity-footer a {
     color: hsl(206, 100%, 40%);
     text-decoration: none;
 }
 
-.answers-empty-state a:hover,
-.answers-footer a:hover {
+.activity-empty-state a:hover,
+.activity-footer a:hover {
     color: hsl(206, 100%, 32%);
     text-decoration: underline;
 }
 
-.answers-footer {
+.activity-footer {
     min-height: 50px;
     padding: 15px 16px;
     border-top: 1px solid hsl(210, 8%, 85%);
