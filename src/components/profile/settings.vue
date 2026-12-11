@@ -30,7 +30,7 @@ const deleteTermsAccepted = ref(false);
         <main class="settings-content">
             <section v-if="activeTab === 'EditProfile'" id="edit-tab" class="edit-content">
                 <div class="edit-heading">
-                    <h1>Edit your profile</h1>
+                    <h2 class="h3 mb-0">Delete Profile</h2>
                 </div>
 
                 <form @submit.prevent>
