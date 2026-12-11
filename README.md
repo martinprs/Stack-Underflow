@@ -11,19 +11,5 @@ Simplified Stack Overflow clone project. It's a mix between [1. Sept 2023](https
 [![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 ## How to
-Install packages
-```bash
-npm i
-```
-Run client
-```bash
-npm run client
-```
-Build client
-```bash
-npm run client-build
-```
-Preview built client project
-```bash
-npm run clien-tpreview
-```
+- [use client commands](docs/CLIENT.md)
+- [setup server](server/SERVER.md)
