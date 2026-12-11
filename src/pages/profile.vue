@@ -1,7 +1,8 @@
 <script setup>
 import { ref } from "vue";
 
-import profile from "../components/profile/profile.vue";
+import Profile from "../components/profile/profile.vue";
+import Activity from "../components/profile/activity.vue";
 
 const activeTab = ref("Profile");
 </script>
@@ -41,8 +42,9 @@ const activeTab = ref("Profile");
             <button class="tab btn" :class="{ active: activeTab === 'Settings' }" @click="activeTab = 'Settings'">Settings</button>
         </div>
 
-        <div class="profile_content">
-            <profile />
+        <div v-if="activeTab === 'Profile' || activeTab === 'Activity'" class="profile_content">
+            <Profile v-if="activeTab === 'Profile'" />
+            <Activity v-else />
         </div>
     </div>
 </template>
