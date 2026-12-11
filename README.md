@@ -15,15 +15,15 @@ Install packages
 ```bash
 npm i
 ```
-Run localhost
+Run client
 ```bash
-npm run dev
+npm run client
 ```
-Build project
+Build client
 ```bash
-npm run build
+npm run client-build
 ```
-Preview built project
+Preview built client project
 ```bash
-npm run preview
+npm run clien-tpreview
 ```
