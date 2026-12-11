@@ -1,14 +1,3 @@
-<script setup>
-import { ref } from "vue";
-
-import Profile from "../components/profile/profile.vue";
-import Activity from "../components/profile/activity.vue";
-import Saves from "../components/profile/saves.vue";
-import Settings from "../components/profile/settings.vue";
-
-const activeTab = ref("Profile");
-</script>
-
 <template>
     <div class="container">
         <div class="info">
@@ -38,17 +27,14 @@ const activeTab = ref("Profile");
         </div>
 
         <div class="profile_tab">
-            <button class="tab btn" :class="{ active: activeTab === 'Profile' }" @click="activeTab = 'Profile'">Profile</button>
-            <button class="tab btn" :class="{ active: activeTab === 'Activity' }" @click="activeTab = 'Activity'">Activity</button>
-            <button class="tab btn" :class="{ active: activeTab === 'Saves' }" @click="activeTab = 'Saves'">Saves</button>
-            <button class="tab btn" :class="{ active: activeTab === 'Settings' }" @click="activeTab = 'Settings'">Settings</button>
+            <RouterLink class="tab btn" to="/profile" exact-active-class="active">Profile</RouterLink>
+            <RouterLink class="tab btn" to="/profile/activity" exact-active-class="active">Activity</RouterLink>
+            <RouterLink class="tab btn" to="/profile/saves" exact-active-class="active">Saves</RouterLink>
+            <RouterLink class="tab btn" to="/profile/settings" exact-active-class="active">Settings</RouterLink>
         </div>
 
         <div class="profile_content">
-            <Profile v-if="activeTab === 'Profile'" />
-            <Activity v-else-if="activeTab === 'Activity'" />
-            <Saves v-else-if="activeTab === 'Saves'" />
-            <Settings v-else-if="activeTab === 'Settings'" />
+            <RouterView />
         </div>
     </div>
 </template>
