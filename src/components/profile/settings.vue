@@ -44,7 +44,7 @@ const deleteTermsAccepted = ref(false);
                         <li>Deletion is irreversible, and you will have no way to regain any of your original content,
                             should this deletion be carried out and you change your mind later on.</li>
                         <li>Your questions and answers will remain on the site, but will be disassociated and anonymized
-                            (the author will be listed as "user30072509") and will not indicate your authorship even if
+                            and will not indicate your authorship even if
                             you later return to the site.</li>
                     </ul>
 
