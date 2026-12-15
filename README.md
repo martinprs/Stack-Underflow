@@ -10,6 +10,7 @@ Simplified Stack Overflow clone project. It's a mix between [1. Sept 2023](https
 [![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-## How to
-- [use client commands](docs/CLIENT.md)
-- [setup server](server/SERVER.md)
+## Documentation
+- [client commands](docs/CLIENT.md)
+- [server setup](docs/SERVER.md)
+- [database schema](docs/database/schema.md/)
